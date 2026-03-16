@@ -1,0 +1,12 @@
+{
+  "mappings": [
+    "/content/dam/:/dam/",
+    "/content/2026/12/cleverleopard06379/:/",
+    "/content/2026/12/cleverleopard06379/configuration:/.helix/config.json",
+    "/content/2026/12/cleverleopard06379/metadata:/metadata.json"
+  ],
+  "includes": [
+    "/content/2026/12/cleverleopard06379/",
+    "/content/dam/2026/12"
+  ]
+}
